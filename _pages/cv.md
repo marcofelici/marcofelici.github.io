@@ -16,7 +16,7 @@ Employment, consultancies and affiliations
   * Economist-Statistician (2024-Current). Household surveys (Directorate General Statistics).
   * Graduate Programme Participant (2022-2024). First year assignment: Distributional Wealth Accounts (Directorate General Statistics). Second year assignment: Securitisations (Directorate General Horizontal Line Supervision).
     
-* University of Cambridge, Bennett Institute for Public Policy (2023-Current)
+* University of Cambridge, Bennett School of Public Policy (2023-Current)
   * Affiliated Researcher 
 
 * Spark Wave (2019-2022)
