@@ -88,12 +88,12 @@ Skills
 * Software/programming
   * Stata
   * R
+  * Python
   * Matlab
   * LaTeX
-  * ECDL Advanced
 * Languages
   * Italian (Native)
   * English (Fluent)
   * Spanish (Intermediate)
-  * German (Basic)
+  * German (Intermediate)
   * French (Basic)
