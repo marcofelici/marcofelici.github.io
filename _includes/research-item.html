@@ -1,0 +1,24 @@
+{% comment %}
+  One research item (publication or working paper) on the Research page.
+  The title toggles an inline panel with the abstract, keywords, links and citation.
+  The first paragraph of each entry repeats the title and co-authors, which are
+  already shown in the summary, so it is left out of the panel.
+{% endcomment %}
+{% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% assign first_para = post.content | split: "</p>" | first %}
+{% assign details_body = post.content | remove_first: first_para | remove_first: "</p>" %}
+{% assign excerpt = post.excerpt | strip_html | strip %}
+
+<div class="list__item research__item">
+  <details class="research-details" id="{{ post.slug }}">
+    <summary class="research-details__summary">
+      <span class="research-details__title">{{ title }}</span>
+      {% if excerpt != "" %}
+        <span class="research-details__excerpt">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+      {% endif %}
+    </summary>
+    <div class="research-details__body">
+      {{ details_body }}
+    </div>
+  </details>
+</div>
