@@ -11,6 +11,7 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.blogPosts reversed %}
+{% assign blog_posts = site.blogPosts | sort: 'date' | reverse %}
+{% for post in blog_posts %}
   {% include archive-single.html %}
 {% endfor %}
