@@ -1,0 +1,20 @@
+{% comment %}
+  One CV entry from a research list in _data (work_in_progress.yml, working_papers.yml),
+  in the same style as archive-single-cv.html. The title links to the item's first link, if any.
+{% endcomment %}
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <li>
+    <h3 class="archive__item-title" itemprop="headline">
+      {% if item.links and item.links.size > 0 and item.links[0].note == nil %}
+        <a href="{{ item.links[0].url }}">{{ item.title }}</a>
+      {% else %}
+        {{ item.title }}
+      {% endif %}
+    </h3>
+    {% if item.coauthors or item.status %}
+      <p class="archive__item-excerpt" itemprop="description">{% if item.coauthors %}With {{ item.coauthors }}{% if item.status %}. {% endif %}{% endif %}{% if item.status %}{{ item.status | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
+    {% endif %}
+    </li>
+  </article>
+</div>
