@@ -1,0 +1,10 @@
+# Work in progress items shown at the top of the Research page.
+# Each item needs a title. "coauthors" and "abstract" are optional:
+# an item with an abstract opens a drop-down when its title is clicked.
+
+- title: "Human mental models of Artificial Intelligence"
+
+- title: "Investing in education or investing in stocks? - Decomposing education inequality in stock market participation"
+  coauthors: "Katarzyna Bankowska, Elena Sofia Gabbani, Athanasios Tsiortas"
+  abstract: >-
+    This paper quantifies and decomposes the gap in stock market participation between individuals with degree-level education (or above) and those without, using two complementary euro-area data sources: the ECB Consumer Expectations Survey (CES) and the ESCB Household Finance and Consumption Survey (HFCS). Education, particularly through its financial literacy component, influences household financial behaviour, which in turn affects economic inequality and monetary policy transmission. We investigate how much of the education gap reflects observable differences (income, demographics, risk preferences) versus residual barriers related to market accessibility or beliefs, connecting our results to the recent literature on households’ mental models and misconceptions about the entry costs and functioning of stock markets. We also propose a decomposition of the CES–HFCS differences, separating the overall level gap into its underlying compositional, coefficient and bias parts.

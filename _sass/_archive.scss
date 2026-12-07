@@ -333,3 +333,17 @@
   from { opacity: 0; transform: translateY(-4px); }
   to   { opacity: 1; transform: none; }
 }
+
+/* items without an abstract: plain title, no drop-down */
+.research-details__summary--static {
+  cursor: default;
+
+  &::before {
+    display: none;
+  }
+
+  .research-details__title,
+  &:hover .research-details__title {
+    color: $text-color;
+  }
+}

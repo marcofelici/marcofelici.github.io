@@ -10,6 +10,12 @@ author_profile: true
 
 {% include base_path %}
 
+**Work in progress**
+
+{% for item in site.data.work_in_progress %}
+  {% include wip-item.html %}
+{% endfor %}
+
 **Publications**
 
 {% for post in site.publications reversed %}
