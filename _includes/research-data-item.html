@@ -1,0 +1,34 @@
+{% comment %}
+  One research item on the Research page, from a list in _data
+  (work_in_progress.yml or working_papers.yml).
+  Optional fields: coauthors, status, abstract, keywords, jel, links (list of label/url).
+  An item with any details opens a drop-down; one without is a plain title.
+{% endcomment %}
+{% if item.abstract or item.keywords or item.jel or item.links %}
+  {% assign has_details = true %}
+{% else %}
+  {% assign has_details = false %}
+{% endif %}
+{% capture summary_inner %}
+      <span class="research-details__title">{{ item.title }}</span>
+      {% if item.coauthors or item.status %}<span class="research-details__excerpt">{% if item.coauthors %}With {{ item.coauthors }}{% if item.status %}. {% endif %}{% endif %}{% if item.status %}{{ item.status | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</span>{% endif %}
+{% endcapture %}
+<div class="list__item research__item">
+  {% if has_details %}
+  <details class="research-details">
+    <summary class="research-details__summary">{{ summary_inner }}</summary>
+    <div class="research-details__body">
+      {% if item.abstract %}{{ item.abstract | markdownify }}{% endif %}
+      {% if item.keywords %}<p><em>Keywords</em>: {{ item.keywords }}</p>{% endif %}
+      {% if item.jel %}<p><em>JEL Classification</em>: {{ item.jel }}</p>{% endif %}
+      {% for link in item.links %}
+        <p>{% if link.note %}{{ link.note | markdownify | remove: "<p>" | remove: "</p>" | strip }} {% endif %}<a href="{{ link.url }}">{{ link.label }}</a></p>
+      {% endfor %}
+    </div>
+  </details>
+  {% else %}
+  <div class="research-details">
+    <div class="research-details__summary research-details__summary--static">{{ summary_inner }}</div>
+  </div>
+  {% endif %}
+</div>

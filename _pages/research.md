@@ -13,7 +13,13 @@ author_profile: true
 **Work in progress**
 
 {% for item in site.data.work_in_progress %}
-  {% include wip-item.html %}
+  {% include research-data-item.html %}
+{% endfor %}
+
+**Working papers**
+
+{% for item in site.data.working_papers %}
+  {% include research-data-item.html %}
 {% endfor %}
 
 **Publications**
@@ -22,7 +28,7 @@ author_profile: true
   {% include research-item.html %}
 {% endfor %}
 
-**Working papers**
+**Older work**
 
 {% for post in site.research reversed %}
   {% include research-item.html %}
