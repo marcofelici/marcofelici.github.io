@@ -48,13 +48,25 @@ Education
   * Exchange Program, University of Wisconsin-Madison (Spring 2015)
 * IB diploma, United World College Red Cross Nordic, 2012
 
+Work in progress
+======
+  <ul>{% for item in site.data.work_in_progress %}
+    {% include cv-data-item.html %}
+  {% endfor %}</ul>
+
+Working papers
+======
+  <ul>{% for item in site.data.working_papers %}
+    {% include cv-data-item.html %}
+  {% endfor %}</ul>
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Working papers
+Older work
 ======
   <ul>{% for post in site.research reversed %}
     {% include archive-single-cv.html %}
