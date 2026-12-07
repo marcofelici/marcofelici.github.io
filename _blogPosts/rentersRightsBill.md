@@ -1,12 +1,8 @@
 ---
 title: "How the Renters' Rights Bill could improve the mental health of private renters"
-collection: publications
-excerpt: '[To blog post](https://www.bennettschool.cam.ac.uk/blog/renters-rights-bill-could-improve-mental-health-of-private-renters/)'
-permalink: /research/rentersRightsBill
 date: 2025-07-16
-venue: 'Bennett Institute Blog'
+venue: "Bennett Institute blog"
+link: "https://www.bennettschool.cam.ac.uk/blog/renters-rights-bill-could-improve-mental-health-of-private-renters/"
+opening: >-
+  My past work has highlighted how mental distress in the United Kingdom (UK) has increased across all housing tenures since 2015, with private renters seeing the steepest relative increase. Why are private renters more vulnerable, and what could the Renters' Rights Bill change?
 ---
-
-[**How the Renters' Rights Bill could improve the mental health of private renters**](https://www.bennettschool.cam.ac.uk/blog/renters-rights-bill-could-improve-mental-health-of-private-renters/)
-
-Private renters face particular mental health risks because their tenancies are insecure. The proposed ban on "no fault" evictions in the Renters' Rights Bill could reduce that risk by making tenancies more stable.

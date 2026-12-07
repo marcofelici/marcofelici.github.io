@@ -1,12 +1,8 @@
 ---
 title: "How has housing tenure been affecting mental health?"
-collection: publications
-excerpt: '[To blog post](https://www.bennettschool.cam.ac.uk/blog/housing-tenure-mental-health/)'
-permalink: /research/housingTenureMentalHealth
 date: 2024-09-02
-venue: 'Bennett Institute Blog'
+venue: "Bennett Institute blog"
+link: "https://www.bennettschool.cam.ac.uk/blog/housing-tenure-mental-health/"
+opening: >-
+  Numerous studies have consistently shown that homeowners tend to report better mental health than renters. While this is a descriptive rather than a causal relationship, how it evolves can be a useful diagnostic tool for housing policy.
 ---
-
-[**How has housing tenure been affecting mental health?**](https://www.bennettschool.cam.ac.uk/blog/housing-tenure-mental-health/)
-
-Different housing tenures are linked to different levels of mental health, and mental distress rose across all UK tenure groups after 2015. Evidence from the UK Household Longitudinal Study shows renters report more distress than homeowners, a trend partly linked to reduced welfare support in the 2010s.

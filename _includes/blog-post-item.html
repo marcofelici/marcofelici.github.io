@@ -1,0 +1,16 @@
+{% comment %}
+  One post on the Blog posts page, as a drop-down like the Research page items.
+  Fields (in _blogPosts): title, date, venue, link, opening (first line or so of the post).
+{% endcomment %}
+<div class="list__item research__item">
+  <details class="research-details">
+    <summary class="research-details__summary">
+      <span class="research-details__title">{{ post.title }}</span>
+      <span class="research-details__excerpt">{{ post.venue }}, {{ post.date | date: "%B %Y" }}</span>
+    </summary>
+    <div class="research-details__body">
+      {% if post.opening %}<p>{{ post.opening }}</p>{% endif %}
+      <p><a href="{{ post.link }}">Read the full post</a></p>
+    </div>
+  </details>
+</div>

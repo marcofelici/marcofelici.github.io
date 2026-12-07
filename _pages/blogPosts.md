@@ -13,5 +13,5 @@ author_profile: true
 
 {% assign blog_posts = site.blogPosts | sort: 'date' | reverse %}
 {% for post in blog_posts %}
-  {% include archive-single.html %}
+  {% include blog-post-item.html %}
 {% endfor %}
