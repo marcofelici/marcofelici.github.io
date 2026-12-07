@@ -13,11 +13,11 @@ author_profile: true
 **Publications**
 
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+  {% include research-item.html %}
 {% endfor %}
 
 **Working papers**
 
 {% for post in site.research reversed %}
-  {% include archive-single.html %}
+  {% include research-item.html %}
 {% endfor %}
