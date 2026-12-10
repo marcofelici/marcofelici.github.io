@@ -2,7 +2,9 @@
 # Each item needs a title. "coauthors" and "abstract" are optional:
 # an item with an abstract opens a drop-down when its title is clicked.
 
-- title: "Human mental models of Artificial Intelligence"
+- title: "Human mental models of AI"
+  abstract: >-
+    How do people conceive of artificial intelligence (AI), and what implications do these conceptions have for how AI is used? I develop a model in which beliefs about AI form under salience: attributes that stand out against the user's alternatives, such as AI's near-zero cost per answer and its uniformly confident delivery, are overweighted. At the same time, the costs of verification and of errors fall in the background and are given comparatively little attention. The model predicts that AI is over-assigned tasks whose output is costly to verify and where errors are unlikely to be discovered, and that the distortion grows with AI's cost advantage over the user's outside option.
 
 - title: "Investing in education or investing in stocks? - Decomposing education inequality in stock market participation"
   coauthors: "Katarzyna Bankowska, Elena Sofia Gabbani, Athanasios Tsiortas"
